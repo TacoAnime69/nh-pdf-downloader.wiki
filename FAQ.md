@@ -26,7 +26,7 @@ On Mac and Linux, you just need to find the "terminal" application. You can sear
 
 ## Pip3 or Python3 was not found. What do I do?
 
-Fist, make sure you have Python installed! 
+First, make sure you have Python installed! 
 
 Then try `pip` and `python` instead.
 
